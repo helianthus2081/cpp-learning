@@ -2,11 +2,10 @@
 #include <string>
 #include <fstream>
 #include <sstream>
-using namespace std;
-
 #ifdef _WIN32
 #include <windows.h>
 #endif
+using namespace std;
 
 
 const int COURSE_NUM = 6;

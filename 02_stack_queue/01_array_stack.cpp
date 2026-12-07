@@ -27,8 +27,8 @@ bool pop(SqStack&s,int&x){
         //cout<<"栈空"<<endl;
         return false;
     }
-    x = s.data[s.top--];
-    s.top--;
+    x = s.data[s.top];
+    --s.top;
     return true;
 }
 //判断栈满
